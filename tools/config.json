@@ -1,0 +1,33 @@
+{
+ "n": 3958,
+ "name": "Purchases Diary",
+ "function": "financial diary of mindful spending with timeline, milestones and monthly retrospective",
+ "palette": "#93c5fd",
+ "layout": "bench",
+ "port": 39580,
+ "defaults": [
+  48.0,
+  3.0,
+  1500.0,
+  1250.0
+ ],
+ "result": [
+  250.0,
+  83.33,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 A36 36 0 0 1 88 30 M92 76 A36 36 0 0 1 32 90\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M88 14 V32 H70 M32 106 V88 H50\" fill=\"none\" stroke=\"#93c5fd\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
