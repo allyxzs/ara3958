@@ -1,0 +1,10 @@
+name: ara3958
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Purchases Diary — financial diary of mindful spending with timeline, milestones and monthly retrospective (ARA 3958, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3958:
+    main: src/main.cr
